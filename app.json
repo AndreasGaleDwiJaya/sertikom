@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Agenda Nusantara",
+    "slug": "agenda-nusantara",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "scheme": "exp+agendanusantara",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.example.agendanusantara"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.example.agendanusantara"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
